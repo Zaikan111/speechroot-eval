@@ -1,0 +1,42 @@
+{
+  "sentences": [
+    {"id": "short_01",  "bucket": "short",  "text": "The sun sets slowly."},
+    {"id": "short_02",  "bucket": "short",  "text": "She reads every single night."},
+    {"id": "short_03",  "bucket": "short",  "text": "Rain fell all morning long."},
+    {"id": "short_04",  "bucket": "short",  "text": "They waved and drove away."},
+    {"id": "short_05",  "bucket": "short",  "text": "Please come inside right now."},
+    {"id": "short_06",  "bucket": "short",  "text": "His voice was calm and steady."},
+    {"id": "short_07",  "bucket": "short",  "text": "The front door is always locked."},
+    {"id": "short_08",  "bucket": "short",  "text": "Bring me a glass of water."},
+    {"id": "short_09",  "bucket": "short",  "text": "Listen carefully to the instructions."},
+    {"id": "short_10",  "bucket": "short",  "text": "She laughed until her sides hurt."},
+    {"id": "short_11",  "bucket": "short",  "text": "He nodded slowly and walked away."},
+    {"id": "short_12",  "bucket": "short",  "text": "The birds began to sing."},
+
+    {"id": "medium_01", "bucket": "medium", "text": "She carefully placed the old photograph back into the worn leather album."},
+    {"id": "medium_02", "bucket": "medium", "text": "Every morning he stopped at the corner bakery for a fresh croissant."},
+    {"id": "medium_03", "bucket": "medium", "text": "The children played in the yard until their mother called them in for dinner."},
+    {"id": "medium_04", "bucket": "medium", "text": "After the storm, the streets were littered with fallen branches and wet leaves."},
+    {"id": "medium_05", "bucket": "medium", "text": "He turned the pages slowly, reading each word as if for the last time."},
+    {"id": "medium_06", "bucket": "medium", "text": "The library closed early on Sundays, but she always stayed until the very end."},
+    {"id": "medium_07", "bucket": "medium", "text": "His grandmother taught him to make bread from scratch every Saturday morning."},
+    {"id": "medium_08", "bucket": "medium", "text": "They argued for hours before finally reaching an agreement that satisfied everyone present."},
+    {"id": "medium_09", "bucket": "medium", "text": "The narrow road wound through the valley, offering glimpses of the river far below."},
+    {"id": "medium_10", "bucket": "medium", "text": "She wrapped the scarf tightly around her neck and stepped out into the cold."},
+    {"id": "medium_11", "bucket": "medium", "text": "The old man sat on the park bench watching the pigeons gather around him."},
+    {"id": "medium_12", "bucket": "medium", "text": "She spent the whole afternoon sorting through boxes of letters she had never opened."},
+
+    {"id": "long_01",   "bucket": "long",   "text": "The train pulled into the station just as the sun was beginning to set behind the mountains, casting long golden rays across the platform where travelers waited with their luggage."},
+    {"id": "long_02",   "bucket": "long",   "text": "She had always believed that the best way to truly understand a foreign city was to wander its streets without a map, stopping wherever something interesting caught her eye."},
+    {"id": "long_03",   "bucket": "long",   "text": "Every evening after dinner, the family would gather around the kitchen table to play cards, and those simple hours became some of the most cherished memories of their childhood."},
+    {"id": "long_04",   "bucket": "long",   "text": "The scientist spent decades studying the migration patterns of birds, and her findings challenged nearly every assumption that ornithologists had held about how these creatures navigate across continents."},
+    {"id": "long_05",   "bucket": "long",   "text": "He remembered the smell of pine needles and wood smoke from those long winter evenings when the whole family huddled around the fireplace telling stories until everyone fell asleep."},
+    {"id": "long_06",   "bucket": "long",   "text": "The old bridge had stood at the edge of town for over a hundred years, weathering floods and storms, and the community fought hard to preserve it when the city proposed tearing it down."},
+    {"id": "long_07",   "bucket": "long",   "text": "Learning a new language as an adult requires patience and humility, because you must be willing to make mistakes in public and accept that progress will come slowly, over months and years."},
+    {"id": "long_08",   "bucket": "long",   "text": "The documentary followed three generations of a fishing family as they navigated the changing tides of industry, technology, and the ocean itself, which had grown harder to predict with each passing year."},
+    {"id": "long_09",   "bucket": "long",   "text": "After working in the same office for thirty years, she retired on a Friday and spent the whole weekend sitting on her porch, watching the neglected garden she had long promised herself to tend."},
+    {"id": "long_10",   "bucket": "long",   "text": "The recipe had been passed down through four generations of the family, written on a card so worn that some of the words had to be guessed from context and memory."},
+    {"id": "long_11",   "bucket": "long",   "text": "When the power went out during the storm, the whole neighborhood came together in a way that surprised everyone, sharing food and candles and sitting on each other's porches until the lights came back."},
+    {"id": "long_12",   "bucket": "long",   "text": "The teacher spent the summer revising her curriculum, convinced that the right story at the start of each lesson would help students remember not just the facts but the feeling of learning."}
+  ]
+}
